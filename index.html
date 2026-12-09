@@ -95,18 +95,32 @@
       <a class="btn btn-outline" href="https://scholar.google.ch/citations?user=spFLsi8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar &#8599;</a>
     </div>
 
-    <!-- interactive agent graph -->
-    <figure class="ag" id="agentGraph" aria-label="Interactive diagram of a voice-AI agent system">
+    <!-- interactive agent system (simulated) -->
+    <figure class="ag" id="agentGraph" aria-label="Interactive, simulated LLM agent system">
       <figcaption class="ag-head">
-        <span class="ag-title">Live: a request through a multi-agent system</span>
-        <button type="button" class="ag-send">Send a request &#8594;</button>
+        <span class="ag-title">Live agent system</span>
+        <span class="ag-sim">Simulated demo &middot; hover, drag, or ask something</span>
       </figcaption>
-      <div class="ag-stage">
-        <svg role="img" aria-label="User, ASR, NLU, orchestrator, retrieval, LLM, tools and insight nodes connected by animated message flows"></svg>
-        <div class="ag-tip" role="tooltip" hidden></div>
+      <div class="ag-body">
+        <div class="ag-stage">
+          <svg role="img" aria-label="Guardrails, planner LLM, retriever, analyst, tools and critic agents passing messages"></svg>
+          <div class="ag-tip" role="tooltip" hidden></div>
+        </div>
+        <aside class="tr" aria-label="Trace of the current request">
+          <div class="tr-label">Trace</div>
+          <div class="tr-q"></div>
+          <div class="tr-status" aria-live="polite"></div>
+          <div class="tr-spans"></div>
+          <div class="tr-ans" aria-live="polite"></div>
+          <div class="tr-foot"></div>
+        </aside>
       </div>
-      <div class="ag-log" aria-live="polite"></div>
-      <p class="ag-hint">Hover a node to see its role &middot; drag nodes around &middot; click <b>User</b> to send a request</p>
+      <form class="ag-ask" autocomplete="off">
+        <label class="sr-only" for="agQ">Ask the agents a question</label>
+        <input id="agQ" type="text" maxlength="140" placeholder="Ask the agents something…">
+        <button type="submit">Send &#8594;</button>
+      </form>
+      <div class="ag-sugg" aria-label="Example requests"></div>
     </figure>
   </section>
 
