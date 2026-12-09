@@ -95,27 +95,18 @@
       <a class="btn btn-outline" href="https://scholar.google.ch/citations?user=spFLsi8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar &#8599;</a>
     </div>
 
-    <!-- agent orchestration graph -->
-    <figure class="agent-wrap" aria-label="Diagram: a user request routed by an orchestrator to intent, retrieval and insight agents">
-      <div class="agent-graph" aria-hidden="true">
-        <svg viewBox="0 0 600 210" width="100%" height="210">
-          <line x1="44" y1="105" x2="248" y2="105"></line>
-          <line x1="248" y1="105" x2="498" y2="42"></line>
-          <line x1="248" y1="105" x2="520" y2="105"></line>
-          <line x1="248" y1="105" x2="498" y2="168"></line>
-        </svg>
-        <span class="pkt" style="left:40.5px; --dx:204px; --dy:0px; --dur:1.6s; --delay:0s;"></span>
-        <span class="pkt" style="left:244.5px; --dx:250px; --dy:-63px; --delay:0.7s;"></span>
-        <span class="pkt" style="left:244.5px; --dx:272px; --dy:0px; --delay:1.0s;"></span>
-        <span class="pkt" style="left:244.5px; --dx:250px; --dy:63px; --delay:1.3s;"></span>
-
-        <div class="node" style="left:44px; top:105px;"><span class="dot dot-muted"></span><span class="node-label">User</span></div>
-        <div class="node node-main" style="left:248px; top:105px;"><span class="dot"></span><span class="node-label">Orchestrator</span></div>
-        <div class="node" style="left:498px; top:42px;"><span class="dot dot-pulse" style="--delay:0s;"></span><span class="node-label">Intent</span></div>
-        <div class="node" style="left:520px; top:105px;"><span class="dot dot-pulse" style="--delay:0.6s;"></span><span class="node-label">Retrieval</span></div>
-        <div class="node" style="left:498px; top:168px;"><span class="dot dot-pulse" style="--delay:1.2s;"></span><span class="node-label">Insight</span></div>
+    <!-- interactive agent graph -->
+    <figure class="ag" id="agentGraph" aria-label="Interactive diagram of a voice-AI agent system">
+      <figcaption class="ag-head">
+        <span class="ag-title">Live: a request through a multi-agent system</span>
+        <button type="button" class="ag-send">Send a request &#8594;</button>
+      </figcaption>
+      <div class="ag-stage">
+        <svg role="img" aria-label="User, ASR, NLU, orchestrator, retrieval, LLM, tools and insight nodes connected by animated message flows"></svg>
+        <div class="ag-tip" role="tooltip" hidden></div>
       </div>
-      <figcaption class="agent-caption">Multi-agent orchestration</figcaption>
+      <div class="ag-log" aria-live="polite"></div>
+      <p class="ag-hint">Hover a node to see its role &middot; drag nodes around &middot; click <b>User</b> to send a request</p>
     </figure>
   </section>
 
@@ -311,5 +302,6 @@
   </footer>
 
 </div>
+<script src="/assets/agent-graph.js" defer></script>
 </body>
 </html>
