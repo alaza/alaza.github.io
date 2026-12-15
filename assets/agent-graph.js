@@ -70,7 +70,7 @@
       { id: 'retriever', span: 'retriever · search', task: 'find sources', ret: 'docs ×3', ms: 480 },
       { id: 'analyst', span: 'analyst · facts', task: 'check figures', ret: 'facts', ms: 420 }
     ],
-    answer: 'I found three relevant sources and drafted a grounded answer with citations. In this demo the agents are simulated; in production each one is a real model or service.',
+    answer: 'In this simulation the planner sends a general question to the retriever and the analyst, and the critic checks the draft before it reaches you. In a real system each step is a model or service.',
     tokens: 1040
   };
 
