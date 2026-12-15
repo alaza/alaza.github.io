@@ -224,6 +224,7 @@ h3 { font-weight: 400; }
 .exp-role { font-family: var(--serif); font-size: 22px; line-height: 1.25; margin-bottom: 3px; }
 .exp-org { font-size: 14.5px; color: var(--accent); margin-bottom: 10px; }
 .exp-text { font-size: 15px; line-height: 1.65; color: var(--muted); max-width: 560px; }
+.exp-text + .exp-text { margin-top: 12px; }
 
 /* ============ Work ============ */
 .cards-gap { gap: 16px; }
